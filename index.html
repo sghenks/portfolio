@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.9.1/remixicon.css">
+    <link rel="stylesheet" href="style.css">
+
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js">
+    </script>
+
+
+    <title>Giorgio Manuel's Portfolio</title>
+</head>
+
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">
+            <img src="https://avatars.githubusercontent.com/u/250669226?v=4" alt="Giorgio Manuel's Avatar">
+            <a href="#">Giorgio Manuel</a>
+        </div>
+
+        <div class="navlinks">
+            <a href="#about">Chi sono</a>
+            <a href="#projects">Progetti</a>
+            <a href="#contact">Contatti</a>
+        </div>
+
+        <button onclick="window.open('https://github.com/sghenks', '_blank')">
+            <i class="ri-github-fill"></i>
+            My GitHub
+        </button>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="left-section">
+
+            <div class="top">
+                <h1>Creative FullStack Web Developer</h1>
+
+                <p>
+                    Ciao! Sono Giorgio Manuel, uno sviluppatore appassionato
+                    di tecnologia, programmazione e creazione di esperienze web.
+                </p>
+
+                <div class="buttons">
+                    <button class="doc">
+                        <i class="ri-file-text-line"></i>
+                        My Documents
+                    </button>
+
+                    <button class="git">
+                        <i class="ri-github-fill"></i>
+                        My GitHub
+                    </button>
+                </div>
+            </div>
+
+            <div class="bottom">
+                <a href="https://github.com/sghenks" target="_blank"><i class="ri-github-fill"></i></a>
+                <a href="https://www.linkedin.com/in/manuel-giorgio-826427386/" target="_blank"><i class="ri-linkedin-box-fill"></i></a>
+                <a href="https://www.instagram.com/sghenkss/" target="_blank"><i class="ri-instagram-line"></i></a>
+            </div>
+
+        </div>
+
+        <div class="hero-3d">
+            <model-viewer src="assets/programmer.glb" alt="Programmatore cartoon seduto al computer" camera-controls
+                auto-rotate autoplay shadow-intensity="1" exposure="1" interaction-prompt="none">
+            </model-viewer>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+
+        <p>Chi sono</p>
+
+        <h2>About Me</h2>
+
+        <div class="items">
+
+            <div class="item">
+                <div class="inner">
+                    <img src="assets/item-1.jpg" alt="Front-End Development">
+
+                    <a href="#">Front-End Development</a>
+
+                    <p>
+                        Creazione di interfacce moderne, responsive e intuitive
+                        utilizzando HTML, CSS e JavaScript.
+                    </p>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="inner">
+                    <img src="assets/item-2.jpg" alt="Back-End Development">
+
+                    <a href="#">Back-End Development</a>
+
+                    <p>
+                        Sviluppo della logica applicativa e gestione dei dati
+                        per applicazioni web.
+                    </p>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="inner">
+                    <img src="assets/item-3.jpg" alt="Full-Stack Integration">
+
+                    <a href="#">Full-Stack Integration</a>
+
+                    <p>
+                        Integrazione tra frontend e backend per realizzare
+                        applicazioni complete e funzionali.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects" id="projects">
+
+        <div class="inner">
+
+            <p class="debug">My Work</p>
+
+            <h2>Featured Projects</h2>
+
+            <p class="info">
+                Alcuni dei miei progetti e lavori personali.
+                Scopri cosa sto sviluppando e le tecnologie che utilizzo.
+            </p>
+
+            <button>
+                <i class="ri-arrow-right-line"></i>
+                Explore All Projects
+            </button>
+
+            <div class="items">
+
+                <div class="item">
+                    <i class="ri-shopping-bag-3-line"></i>
+                    <h3>E-Commerce Website</h3>
+                    <p>
+                        Un progetto web dedicato alla vendita online
+                        con un'interfaccia semplice e intuitiva.
+                    </p>
+                </div>
+
+                <div class="item">
+                    <i class="ri-id-card-line"></i>
+                    <h3>Personal Portfolio</h3>
+                    <p>
+                        Il mio portfolio personale per presentare
+                        competenze, progetti e contatti.
+                    </p>
+                </div>
+
+                <div class="item">
+                    <i class="ri-apps-line"></i>
+                    <h3>Web Applications</h3>
+                    <p>
+                        Applicazioni web progettate per offrire
+                        funzionalità utili e una buona esperienza utente.
+                    </p>
+                </div>
+
+                <div class="item">
+                    <i class="ri-news-line"></i>
+                    <h3>News Website</h3>
+                    <p>
+                        Un sito dedicato alla visualizzazione
+                        e organizzazione di notizie e contenuti.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+
+        <h2>Let's Work Together</h2>
+
+        <p>
+            Hai un progetto in mente o vuoi semplicemente contattarmi?
+            Sarò felice di conoscerti!
+        </p>
+
+        <div class="items">
+
+            <div class="item">
+                <i class="ri-calendar-line"></i>
+
+                <h3>Schedule a Call</h3>
+
+                <p>
+                    Parliamo delle tue idee e di possibili collaborazioni.
+                </p>
+
+                <button>
+                    Get in Touch
+                    <i class="ri-arrow-right-line"></i>
+                </button>
+            </div>
+
+            <div class="item">
+                <i class="ri-folder-user-line"></i>
+
+                <h3>Explore My Work</h3>
+
+                <p>
+                    Scopri i miei progetti e guarda cosa sono in grado di realizzare.
+                </p>
+
+                <button onclick="document.querySelector('#projects').scrollIntoView({ behavior: 'smooth' })">
+                    View Projects
+                    <i class="ri-arrow-right-line"></i>
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="top">
+            <div class="logo">
+                <img src="https://avatars.githubusercontent.com/u/250669226?v=4" alt="Giorgio Manuel's Avatar">
+                <a href="#">Giorgio Manuel</a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/sghenks" target="_blank"><i class="ri-github-fill"></i></a>
+                <a href="https://www.linkedin.com/in/manuel-giorgio-826427386/" target="_blank"><i class="ri-linkedin-box-fill"></i></a>
+                <a href="https://www.instagram.com/sghenkss/" target="_blank"><i class="ri-instagram-line"></i></a>
+            </div>
+        </div>
+
+        <div class="separator"></div>
+
+        <div class="bottom">
+            <p>© 2026 Giorgio Manuel. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
